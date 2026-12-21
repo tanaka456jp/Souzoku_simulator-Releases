@@ -1,10 +1,10 @@
 {
     "schemaVersion":  1,
     "product":  "souzoku-simulator",
-    "version":  "1.7.1",
+    "version":  "1.7.0",
     "channel":  "stable",
-    "sha256":  "92b578cc764d5a17f3d41f1abf391d39a02dd4336a81df2275eb8f7a6b7675b2",
-    "releaseNotes":  "Ver1.7.1: 複数の贈与対象者を登録した際に、全員分を試算へ反映できるよう修正しました。贈与可能額の上限判定と顧客向け報告書の表示にも反映しています。",
-    "downloadUrl":  "https://raw.githubusercontent.com/tanaka456jp/Souzoku_simulator-Releases/main/updates/Souzoku_Simulator_Ver1.7.1_Update.xlsm",
+    "sha256":  "d8dd56091c03ed1aeea46371af5442b304e83a23ea65904a62c6fff4748037e8",
+    "releaseNotes":  "Ver1.7.0: 入力欄の表示を整理し、シミュレーション期間を「平均余命」または「任意期間」から選択できるようにしました。ブック内の操作説明、起動時の毎回更新確認（更新がある場合だけ通知）、計算説明資料（Word）、開発用ブックと運用用ブックの分離を追加・改善しました。",
+    "downloadUrl":  "https://raw.githubusercontent.com/tanaka456jp/Souzoku_simulator-Releases/main/updates/Souzoku_Simulator_Ver1.7.0_Update.xlsm",
     "customerReady":  true
 }
